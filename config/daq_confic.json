@@ -1,0 +1,28 @@
+cat << 'EOF' > config/daq_config.json
+{
+  "hardware": {
+    "device_type": "T8",
+    "connection_type": "ANY",
+    "identifier": "ANY",
+    "scan_rate_hz": 1000,
+    "stream_resolution_index": 3,
+    "ain_ranges": {
+      "AIN0": 11.0,
+      "AIN1": 11.0,
+      "AIN2": 11.0,
+      "AIN3": 11.0
+    }
+  },
+  "calibration": {
+    "isoblock_voltage_multiplier": 200.0,
+    "ea_voltage_multiplier": 50.0,
+    "ea_voltage_offset": 5.0,
+    "ea_current_multiplier": 1.142857
+  },
+  "trigger": {
+    "pre_trigger_buffer_sec": 2.0,
+    "current_threshold_v": 0.65,
+    "voltage_drop_threshold_pct": 0.80
+  }
+}
+EOF

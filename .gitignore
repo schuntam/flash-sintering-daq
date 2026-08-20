@@ -216,3 +216,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =========================================================
+# DAQ & Lab Data Exports (Ignore Large/Proprietary Datasets)
+# =========================================================
+data/raw/*
+data/processed/*
+
+# Keep directory structure intact on git clone
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Exclude standalone CSV/data files generated in root or scripts
+*.csv
+*.tsv
+*.dat
+
+# Output plots and figures
+data/**/*.png
+data/**/*.jpg
+data/**/*.pdf
+*.png
+*.jpg
+*.pdf
+
+# Allow explicitly tracked sample/demo files for recruiters
+!data/sample_trial.csv
+!data/sample_plot.png
+
+# OS-specific metadata
+.DS_Store
+Thumbs.db
